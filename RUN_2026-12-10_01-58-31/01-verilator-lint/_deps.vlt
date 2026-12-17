@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/longhnse204586/p5-risc8-axi-soc/runs/RUN_2026-12-10_01-58-31/tmp/a61d2a9959744b09b80bb4353584af9a.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/longhnse204586/p5-risc8-axi-soc/runs/RUN_2026-12-10_01-58-31/tmp/a61d2a9959744b09b80bb4353584af9a.bb.v"

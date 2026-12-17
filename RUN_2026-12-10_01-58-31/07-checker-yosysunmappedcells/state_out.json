@@ -1,0 +1,14 @@
+{
+    "json_h": "/home/longhnse204586/p5-risc8-axi-soc/runs/RUN_2026-12-10_01-58-31/05-yosys-jsonheader/risc8_soc_top.h.json",
+    "nl": "/home/longhnse204586/p5-risc8-axi-soc/runs/RUN_2026-12-10_01-58-31/06-yosys-synthesis/risc8_soc_top.nl.v",
+    "metrics": {
+        "design__lint_error__count": 0,
+        "design__lint_timing_construct__count": 0,
+        "design__lint_warning__count": 464,
+        "design__inferred_latch__count": 0,
+        "design__instance__count": 3221,
+        "design__instance__area": 44342.528,
+        "design__instance_unmapped__count": 0,
+        "synthesis__check_error__count": 0
+    }
+}

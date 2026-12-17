@@ -1,0 +1,1519 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+
+1. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/runs/RUN_2026-12-10_01-58-31/tmp/a61d2a9959744b09b80bb4353584af9a.bb.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/runs/RUN_2026-12-10_01-58-31/tmp/a61d2a9959744b09b80bb4353584af9a.bb.v' to AST representation.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_20_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_40_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_60_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_80_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_2'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a222oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__conb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_3'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__diode_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd1_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s2s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s4s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s6s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fah_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcin_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcon_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_bleeder_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_3'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0n_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0p_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1n_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1p_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputisolatch_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrckapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__macro_sparecell'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probe_p_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probec_p_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvpwrvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_4'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/risc8_soc_top.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/risc8_soc_top.v' to AST representation.
+Storing AST representation for module `$abstract\risc8_soc_top'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v' to AST representation.
+Storing AST representation for module `$abstract\risc8_pipe'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/alu.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/alu.v' to AST representation.
+Storing AST representation for module `$abstract\alu'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/regfile.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v' to AST representation.
+Storing AST representation for module `$abstract\regfile'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/prog_rom.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/prog_rom.v' to AST representation.
+Storing AST representation for module `$abstract\prog_rom'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v' to AST representation.
+Storing AST representation for module `$abstract\axil_master'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v' to AST representation.
+Storing AST representation for module `$abstract\axil_interconnect'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v' to AST representation.
+Storing AST representation for module `$abstract\axil_ram'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v' to AST representation.
+Storing AST representation for module `$abstract\axil2reg8'.
+Successfully finished Verilog frontend.
+
+11. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/axil_timer.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/axil_timer.v' to AST representation.
+Storing AST representation for module `$abstract\axil_timer'.
+Successfully finished Verilog frontend.
+
+12. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v' to AST representation.
+Storing AST representation for module `$abstract\gp_timer'.
+Successfully finished Verilog frontend.
+
+13. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/axil_adc.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/axil_adc.v' to AST representation.
+Storing AST representation for module `$abstract\axil_adc'.
+Successfully finished Verilog frontend.
+
+14. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v' to AST representation.
+Storing AST representation for module `$abstract\adc_periph'.
+Successfully finished Verilog frontend.
+
+15. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v' to AST representation.
+Storing AST representation for module `$abstract\adc_sar'.
+Successfully finished Verilog frontend.
+
+16. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/adc_to_bcd.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/adc_to_bcd.v' to AST representation.
+Storing AST representation for module `$abstract\adc_to_bcd'.
+Successfully finished Verilog frontend.
+
+17. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v' to AST representation.
+Storing AST representation for module `$abstract\axil2apb'.
+Successfully finished Verilog frontend.
+
+18. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v' to AST representation.
+Storing AST representation for module `$abstract\apb_uart'.
+Successfully finished Verilog frontend.
+
+19. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/uart_tx.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/uart_tx.v' to AST representation.
+Storing AST representation for module `$abstract\uart_tx'.
+Successfully finished Verilog frontend.
+
+20. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v' to AST representation.
+Storing AST representation for module `$abstract\uart_rx'.
+Successfully finished Verilog frontend.
+
+21. Executing Verilog-2005 frontend: /home/longhnse204586/p5-risc8-axi-soc/src/apb_gpio.v
+Parsing SystemVerilog input from `/home/longhnse204586/p5-risc8-axi-soc/src/apb_gpio.v' to AST representation.
+Storing AST representation for module `$abstract\apb_gpio'.
+Successfully finished Verilog frontend.
+
+22. Executing HIERARCHY pass (managing design hierarchy).
+
+23. Executing AST frontend in derive mode using pre-parsed AST for module `\risc8_soc_top'.
+Generating RTLIL representation for module `\risc8_soc_top'.
+
+23.1. Analyzing design hierarchy..
+Top module:  \risc8_soc_top
+
+23.2. Executing AST frontend in derive mode using pre-parsed AST for module `\apb_gpio'.
+Generating RTLIL representation for module `\apb_gpio'.
+Parameter \CLKS_PER_BIT = 868
+
+23.3. Executing AST frontend in derive mode using pre-parsed AST for module `\apb_uart'.
+Parameter \CLKS_PER_BIT = 868
+Generating RTLIL representation for module `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100'.
+
+23.4. Executing AST frontend in derive mode using pre-parsed AST for module `\axil2apb'.
+Generating RTLIL representation for module `\axil2apb'.
+
+23.5. Executing AST frontend in derive mode using pre-parsed AST for module `\axil_timer'.
+Generating RTLIL representation for module `\axil_timer'.
+
+23.6. Executing AST frontend in derive mode using pre-parsed AST for module `\axil_adc'.
+Generating RTLIL representation for module `\axil_adc'.
+
+23.7. Executing AST frontend in derive mode using pre-parsed AST for module `\axil_ram'.
+Generating RTLIL representation for module `\axil_ram'.
+
+23.8. Executing AST frontend in derive mode using pre-parsed AST for module `\axil_interconnect'.
+Generating RTLIL representation for module `\axil_interconnect'.
+
+23.9. Executing AST frontend in derive mode using pre-parsed AST for module `\axil_master'.
+Generating RTLIL representation for module `\axil_master'.
+
+23.10. Executing AST frontend in derive mode using pre-parsed AST for module `\prog_rom'.
+Generating RTLIL representation for module `\prog_rom'.
+
+23.11. Executing AST frontend in derive mode using pre-parsed AST for module `\risc8_pipe'.
+Generating RTLIL representation for module `\risc8_pipe'.
+
+23.12. Analyzing design hierarchy..
+Top module:  \risc8_soc_top
+Used module:     \apb_gpio
+Used module:     $paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100
+Used module:     \axil2apb
+Used module:     \axil_timer
+Used module:     \axil_adc
+Used module:     \axil_ram
+Used module:     \axil_interconnect
+Used module:     \axil_master
+Used module:     \prog_rom
+Used module:     \risc8_pipe
+
+23.13. Executing AST frontend in derive mode using pre-parsed AST for module `\alu'.
+Generating RTLIL representation for module `\alu'.
+
+23.14. Executing AST frontend in derive mode using pre-parsed AST for module `\regfile'.
+Generating RTLIL representation for module `\regfile'.
+
+23.15. Executing AST frontend in derive mode using pre-parsed AST for module `\adc_sar'.
+Generating RTLIL representation for module `\adc_sar'.
+
+23.16. Executing AST frontend in derive mode using pre-parsed AST for module `\adc_periph'.
+Generating RTLIL representation for module `\adc_periph'.
+Parameter \NREGS = 4
+
+23.17. Executing AST frontend in derive mode using pre-parsed AST for module `\axil2reg8'.
+Parameter \NREGS = 4
+Generating RTLIL representation for module `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100'.
+
+23.18. Executing AST frontend in derive mode using pre-parsed AST for module `\gp_timer'.
+Generating RTLIL representation for module `\gp_timer'.
+Parameter \NREGS = 11
+
+23.19. Executing AST frontend in derive mode using pre-parsed AST for module `\axil2reg8'.
+Parameter \NREGS = 11
+Generating RTLIL representation for module `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011'.
+Parameter \CLKS_PER_BIT = 868
+
+23.20. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_rx'.
+Parameter \CLKS_PER_BIT = 868
+Generating RTLIL representation for module `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100'.
+Parameter \CLKS_PER_BIT = 868
+
+23.21. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_tx'.
+Parameter \CLKS_PER_BIT = 868
+Generating RTLIL representation for module `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100'.
+
+23.22. Analyzing design hierarchy..
+Top module:  \risc8_soc_top
+Used module:     \apb_gpio
+Used module:     $paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100
+Used module:         $paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100
+Used module:         $paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100
+Used module:     \axil2apb
+Used module:     \axil_timer
+Used module:         \gp_timer
+Used module:         $paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011
+Used module:     \axil_adc
+Used module:         \adc_sar
+Used module:         \adc_periph
+Used module:         $paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100
+Used module:     \axil_ram
+Used module:     \axil_interconnect
+Used module:     \axil_master
+Used module:     \prog_rom
+Used module:     \risc8_pipe
+Used module:         \alu
+Used module:         \regfile
+
+23.23. Executing AST frontend in derive mode using pre-parsed AST for module `\adc_to_bcd'.
+Generating RTLIL representation for module `\adc_to_bcd'.
+
+23.24. Analyzing design hierarchy..
+Top module:  \risc8_soc_top
+Used module:     \apb_gpio
+Used module:     $paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100
+Used module:         $paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100
+Used module:         $paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100
+Used module:     \axil2apb
+Used module:     \axil_timer
+Used module:         \gp_timer
+Used module:         $paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011
+Used module:     \axil_adc
+Used module:         \adc_sar
+Used module:         \adc_periph
+Used module:             \adc_to_bcd
+Used module:         $paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100
+Used module:     \axil_ram
+Used module:     \axil_interconnect
+Used module:     \axil_master
+Used module:     \prog_rom
+Used module:     \risc8_pipe
+Used module:         \alu
+Used module:         \regfile
+
+23.25. Analyzing design hierarchy..
+Top module:  \risc8_soc_top
+Used module:     \apb_gpio
+Used module:     $paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100
+Used module:         $paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100
+Used module:         $paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100
+Used module:     \axil2apb
+Used module:     \axil_timer
+Used module:         \gp_timer
+Used module:         $paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011
+Used module:     \axil_adc
+Used module:         \adc_sar
+Used module:         \adc_periph
+Used module:             \adc_to_bcd
+Used module:         $paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100
+Used module:     \axil_ram
+Used module:     \axil_interconnect
+Used module:     \axil_master
+Used module:     \prog_rom
+Used module:     \risc8_pipe
+Used module:         \alu
+Used module:         \regfile
+Removing unused module `$abstract\apb_gpio'.
+Removing unused module `$abstract\uart_rx'.
+Removing unused module `$abstract\uart_tx'.
+Removing unused module `$abstract\apb_uart'.
+Removing unused module `$abstract\axil2apb'.
+Removing unused module `$abstract\adc_to_bcd'.
+Removing unused module `$abstract\adc_sar'.
+Removing unused module `$abstract\adc_periph'.
+Removing unused module `$abstract\axil_adc'.
+Removing unused module `$abstract\gp_timer'.
+Removing unused module `$abstract\axil_timer'.
+Removing unused module `$abstract\axil2reg8'.
+Removing unused module `$abstract\axil_ram'.
+Removing unused module `$abstract\axil_interconnect'.
+Removing unused module `$abstract\axil_master'.
+Removing unused module `$abstract\prog_rom'.
+Removing unused module `$abstract\regfile'.
+Removing unused module `$abstract\alu'.
+Removing unused module `$abstract\risc8_pipe'.
+Removing unused module `$abstract\risc8_soc_top'.
+Removed 20 unused modules.
+Renaming module risc8_soc_top to risc8_soc_top.
+
+24. Executing PROC pass (convert processes to netlists).
+
+24.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+24.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_soc_top.v:56$2 in module risc8_soc_top.
+Marked 2 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_to_bcd.v:23$577 in module adc_to_bcd.
+Marked 6 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_tx.v:26$559 in module $paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.
+Marked 7 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:37$545 in module $paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:27$543 in module $paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.
+Marked 3 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$532 in module $paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.
+Marked 2 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:43$512 in module $paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:103$505 in module gp_timer.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:96$495 in module gp_timer.
+Marked 5 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467 in module gp_timer.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:36$457 in module gp_timer.
+Marked 3 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$445 in module $paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.
+Marked 2 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:43$425 in module $paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:59$418 in module adc_periph.
+Marked 2 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:36$416 in module adc_periph.
+Marked 5 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:27$398 in module adc_sar.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:20$395 in module adc_sar.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:53$394 in module regfile.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:40$393 in module regfile.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:17$391 in module regfile.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/alu.v:10$384 in module alu.
+Marked 5 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370 in module risc8_pipe.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/prog_rom.v:6$265 in module prog_rom.
+Marked 3 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261 in module axil_master.
+Marked 4 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$206 in module axil_interconnect.
+Marked 4 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$156 in module axil_interconnect.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:147$151 in module axil_interconnect.
+Marked 3 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:128$139 in module axil_interconnect.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:98$125 in module axil_interconnect.
+Marked 4 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:76$112 in module axil_interconnect.
+Marked 2 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:49$102 in module axil_ram.
+Marked 2 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:37$98 in module axil_ram.
+Marked 5 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61 in module axil_ram.
+Removed 1 dead cases from process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48 in module axil2apb.
+Marked 4 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48 in module axil2apb.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v:74$30 in module $paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.
+Marked 2 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v:62$24 in module $paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.
+Marked 1 switch rules as full_case in process $proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_gpio.v:18$12 in module apb_gpio.
+Removed a total of 1 dead cases.
+
+24.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 21 redundant assignments.
+Promoted 34 assignments to connections.
+
+24.4. Executing PROC_INIT pass (extract init attributes).
+
+24.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `\risc8_soc_top.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_soc_top.v:56$2'.
+Found async reset \rst_n in `\adc_to_bcd.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_to_bcd.v:23$577'.
+Found async reset \rst_n in `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_tx.v:26$559'.
+Found async reset \rst_n in `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:37$545'.
+Found async reset \rst_n in `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:27$543'.
+Found async reset \rst_n in `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$532'.
+Found async reset \rst_n in `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:43$512'.
+Found async reset \rst_n in `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:96$495'.
+Found async reset \rst_n in `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+Found async reset \rst_n in `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:36$457'.
+Found async reset \rst_n in `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$445'.
+Found async reset \rst_n in `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:43$425'.
+Found async reset \rst_n in `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:36$416'.
+Found async reset \rst_n in `\adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:27$398'.
+Found async reset \rst_n in `\adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:20$395'.
+Found async reset \rst_n in `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:17$391'.
+Found async reset \rst_n in `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+Found async reset \rst_n in `\axil_master.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261'.
+Found async reset \rst_n in `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:147$151'.
+Found async reset \rst_n in `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:98$125'.
+Found async reset \rst_n in `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:49$102'.
+Found async reset \rst_n in `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:37$98'.
+Found async reset \rst_n in `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+Found async reset \rst_n in `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v:62$24'.
+Found async reset \rst_n in `\apb_gpio.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_gpio.v:18$12'.
+
+24.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 1 switch.
+<suppressed ~118 debug messages>
+
+24.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\risc8_soc_top.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_soc_top.v:56$2'.
+     1/1: $0\bus_err[0:0]
+Creating decoders for process `\adc_to_bcd.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_to_bcd.v:23$577'.
+     1/5: $0\bcd[11:0]
+     2/5: $0\n[3:0]
+     3/5: $0\mv[9:0]
+     4/5: $0\done[0:0]
+     5/5: $0\busy[0:0]
+Creating decoders for process `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_tx.v:26$559'.
+     1/5: $0\clk_cnt[15:0]
+     2/5: $0\tx[0:0]
+     3/5: $0\shreg[7:0]
+     4/5: $0\bit_idx[2:0]
+     5/5: $0\state[1:0]
+Creating decoders for process `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:37$545'.
+     1/6: $0\done[0:0]
+     2/6: $0\shreg[7:0]
+     3/6: $0\bit_idx[2:0]
+     4/6: $0\clk_cnt[15:0]
+     5/6: $0\state[1:0]
+     6/6: $0\data[7:0]
+Creating decoders for process `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:27$543'.
+     1/2: $0\rx_sync[0:0]
+     2/2: $0\rx_meta[0:0]
+Creating decoders for process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$532'.
+     1/8: $0\wr_data_q[7:0]
+     2/8: $0\wr_addr_q[3:0]
+     3/8: $0\wr_q[0:0]
+     4/8: $0\s_rvalid[0:0]
+     5/8: $0\s_rresp[1:0]
+     6/8: $0\s_rdata[31:0]
+     7/8: $0\s_bvalid[0:0]
+     8/8: $0\s_bresp[1:0]
+Creating decoders for process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:43$512'.
+     1/1: $0\wcnt[1:0]
+Creating decoders for process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:103$505'.
+     1/1: $1\rdata[7:0]
+Creating decoders for process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:96$495'.
+     1/1: $0\pwm_out[0:0]
+Creating decoders for process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+     1/15: $0\tick[0:0]
+     2/15: $0\pmax[14:0]
+     3/15: $0\clr[0:0]
+     4/15: $0\f_cap[0:0]
+     5/15: $0\f_cmp[0:0]
+     6/15: $0\f_ovf[0:0]
+     7/15: $0\rd_tmp[7:0]
+     8/15: $0\wr_tmp[7:0]
+     9/15: $0\pcnt[14:0]
+    10/15: $0\cap[15:0]
+    11/15: $0\cnt[15:0]
+    12/15: $0\psc[3:0]
+    13/15: $0\ctrl[6:0]
+    14/15: $0\cmp[15:0]
+    15/15: $0\top[15:0]
+Creating decoders for process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:36$457'.
+     1/1: $0\cap_sync[2:0]
+Creating decoders for process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$445'.
+     1/8: $0\wr_data_q[7:0]
+     2/8: $0\wr_addr_q[3:0]
+     3/8: $0\wr_q[0:0]
+     4/8: $0\s_rvalid[0:0]
+     5/8: $0\s_rresp[1:0]
+     6/8: $0\s_rdata[31:0]
+     7/8: $0\s_bvalid[0:0]
+     8/8: $0\s_bresp[1:0]
+Creating decoders for process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:43$425'.
+     1/1: $0\wcnt[1:0]
+Creating decoders for process `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:59$418'.
+     1/1: $1\rdata[7:0]
+Creating decoders for process `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:36$416'.
+     1/9: $0\new_flag[0:0]
+     2/9: $0\mvo_q[3:0]
+     3/9: $0\mvt_q[3:0]
+     4/9: $0\mvh_q[3:0]
+     5/9: $0\dig_o[3:0]
+     6/9: $0\dig_t[3:0]
+     7/9: $0\dig_h[3:0]
+     8/9: $0\code_q[7:0]
+     9/9: $0\data[7:0]
+Creating decoders for process `\adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:27$398'.
+     1/7: $0\done[0:0]
+     2/7: $0\count[3:0]
+     3/7: $0\bit_n[2:0]
+     4/7: $0\result[7:0]
+     5/7: $0\sample[0:0]
+     6/7: $0\dac[7:0]
+     7/7: $0\state[1:0]
+Creating decoders for process `\adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:20$395'.
+     1/1: $0\cmp_sync[1:0]
+Creating decoders for process `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:53$394'.
+     1/1: $1\rdata_b[7:0]
+Creating decoders for process `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:40$393'.
+     1/1: $1\rdata_a[7:0]
+Creating decoders for process `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:17$391'.
+     1/7: $0\r7[7:0]
+     2/7: $0\r6[7:0]
+     3/7: $0\r5[7:0]
+     4/7: $0\r4[7:0]
+     5/7: $0\r3[7:0]
+     6/7: $0\r2[7:0]
+     7/7: $0\r1[7:0]
+Creating decoders for process `\alu.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/alu.v:10$384'.
+     1/1: $1\y[7:0]
+Creating decoders for process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+     1/24: $0\mw_res[7:0]
+     2/24: $0\mw_we[0:0]
+     3/24: $0\mw_rd[2:0]
+     4/24: $0\mw_valid[0:0]
+     5/24: $0\em_sdata[7:0]
+     6/24: $0\em_addr[7:0]
+     7/24: $0\em_res[7:0]
+     8/24: $0\em_we[0:0]
+     9/24: $0\em_rd[2:0]
+    10/24: $0\em_op[3:0]
+    11/24: $0\em_valid[0:0]
+    12/24: $0\de_imm[7:0]
+    13/24: $0\de_b[7:0]
+    14/24: $0\de_a[7:0]
+    15/24: $0\de_fwd_b[1:0]
+    16/24: $0\de_fwd_a[1:0]
+    17/24: $0\de_we[0:0]
+    18/24: $0\de_rd[2:0]
+    19/24: $0\de_op[3:0]
+    20/24: $0\de_valid[0:0]
+    21/24: $0\fd_valid[0:0]
+    22/24: $0\fd_instr[15:0]
+    23/24: $0\halt_seen[0:0]
+    24/24: $0\pc[7:0]
+Creating decoders for process `\prog_rom.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/prog_rom.v:6$265'.
+     1/1: $1\data[15:0]
+Creating decoders for process `\axil_master.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261'.
+     1/10: $0\lane[1:0]
+     2/10: $0\state[2:0]
+     3/10: $0\m_arvalid[0:0]
+     4/10: $0\m_araddr[31:0]
+     5/10: $0\m_wvalid[0:0]
+     6/10: $0\m_wstrb[3:0]
+     7/10: $0\m_wdata[31:0]
+     8/10: $0\m_awvalid[0:0]
+     9/10: $0\m_awaddr[31:0]
+    10/10: $0\last_resp[1:0]
+Creating decoders for process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$206'.
+     1/4: $4\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$110.$result[2:0]$219
+     2/4: $3\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$110.$result[2:0]$215
+     3/4: $2\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$110.$result[2:0]$213
+     4/4: $1\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$110.$result[2:0]$211
+Creating decoders for process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$156'.
+     1/4: $4\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$109.$result[2:0]$169
+     2/4: $3\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$109.$result[2:0]$165
+     3/4: $2\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$109.$result[2:0]$163
+     4/4: $1\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$109.$result[2:0]$161
+Creating decoders for process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:147$151'.
+     1/3: $0\err_rvalid[0:0]
+     2/3: $0\rd_sel[2:0]
+     3/3: $0\rd_busy[0:0]
+Creating decoders for process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:128$139'.
+     1/5: $1\s_rdata[31:0]
+     2/5: $1\s_rresp[1:0]
+     3/5: $1\s_rvalid[0:0]
+     4/5: $2\s_arready[0:0]
+     5/5: $1\s_arready[0:0]
+Creating decoders for process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:98$125'.
+     1/5: $0\err_bvalid[0:0]
+     2/5: $0\err_w_done[0:0]
+     3/5: $0\err_aw_done[0:0]
+     4/5: $0\wr_sel[2:0]
+     5/5: $0\wr_busy[0:0]
+Creating decoders for process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:76$112'.
+     1/5: $1\s_bresp[1:0]
+     2/5: $1\s_bvalid[0:0]
+     3/5: $1\s_wready[0:0]
+     4/5: $2\s_awready[0:0]
+     5/5: $1\s_awready[0:0]
+Creating decoders for process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:49$102'.
+     1/2: $0\s_rvalid[0:0]
+     2/2: $0\s_rdata[31:0]
+Creating decoders for process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:37$98'.
+     1/1: $0\s_bvalid[0:0]
+Creating decoders for process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+     1/25: $2$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$57_EN[31:0]$97
+     2/25: $2$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$57_DATA[31:0]$96
+     3/25: $2$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$57_ADDR[1:0]$95
+     4/25: $2$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$56_EN[31:0]$94
+     5/25: $2$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$56_DATA[31:0]$93
+     6/25: $2$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$56_ADDR[1:0]$92
+     7/25: $2$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$55_EN[31:0]$91
+     8/25: $2$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$55_DATA[31:0]$90
+     9/25: $2$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$55_ADDR[1:0]$89
+    10/25: $2$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$54_EN[31:0]$88
+    11/25: $2$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$54_DATA[31:0]$87
+    12/25: $2$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$54_ADDR[1:0]$86
+    13/25: $1\k[31:0]
+    14/25: $1$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$57_EN[31:0]$85
+    15/25: $1$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$57_DATA[31:0]$84
+    16/25: $1$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$57_ADDR[1:0]$83
+    17/25: $1$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$56_EN[31:0]$82
+    18/25: $1$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$56_DATA[31:0]$81
+    19/25: $1$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$56_ADDR[1:0]$80
+    20/25: $1$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$55_EN[31:0]$79
+    21/25: $1$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$55_DATA[31:0]$78
+    22/25: $1$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$55_ADDR[1:0]$77
+    23/25: $1$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$54_EN[31:0]$76
+    24/25: $1$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$54_DATA[31:0]$75
+    25/25: $1$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$54_ADDR[1:0]$74
+Creating decoders for process `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+     1/12: $0\state[1:0]
+     2/12: $0\psel[0:0]
+     3/12: $0\s_rvalid[0:0]
+     4/12: $0\s_rresp[1:0]
+     5/12: $0\s_rdata[31:0]
+     6/12: $0\s_bvalid[0:0]
+     7/12: $0\s_bresp[1:0]
+     8/12: $0\penable[0:0]
+     9/12: $0\pwrite[0:0]
+    10/12: $0\pstrb[3:0]
+    11/12: $0\pwdata[31:0]
+    12/12: $0\paddr[31:0]
+Creating decoders for process `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v:74$30'.
+     1/1: $1\prdata[31:0]
+Creating decoders for process `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v:62$24'.
+     1/2: $0\rx_valid[0:0]
+     2/2: $0\rx_buf[7:0]
+Creating decoders for process `\apb_gpio.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_gpio.v:18$12'.
+     1/1: $0\gpio_out[7:0]
+
+24.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\gp_timer.\rdata' from process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:103$505'.
+No latch inferred for signal `\adc_periph.\rdata' from process `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:59$418'.
+No latch inferred for signal `\regfile.\rdata_b' from process `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:53$394'.
+No latch inferred for signal `\regfile.\rdata_a' from process `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:40$393'.
+No latch inferred for signal `\alu.\y' from process `\alu.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/alu.v:10$384'.
+No latch inferred for signal `\prog_rom.\data' from process `\prog_rom.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/prog_rom.v:6$265'.
+No latch inferred for signal `\axil_interconnect.\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$108.$result' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$206'.
+No latch inferred for signal `\axil_interconnect.\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$110.$result' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$206'.
+No latch inferred for signal `\axil_interconnect.\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$110.a' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$206'.
+No latch inferred for signal `\axil_interconnect.\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$107.$result' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$156'.
+No latch inferred for signal `\axil_interconnect.\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$109.$result' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$156'.
+No latch inferred for signal `\axil_interconnect.\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$109.a' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$156'.
+No latch inferred for signal `\axil_interconnect.\s_arready' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:128$139'.
+No latch inferred for signal `\axil_interconnect.\s_rdata' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:128$139'.
+No latch inferred for signal `\axil_interconnect.\s_rresp' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:128$139'.
+No latch inferred for signal `\axil_interconnect.\s_rvalid' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:128$139'.
+No latch inferred for signal `\axil_interconnect.\s_awready' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:76$112'.
+No latch inferred for signal `\axil_interconnect.\s_wready' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:76$112'.
+No latch inferred for signal `\axil_interconnect.\s_bresp' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:76$112'.
+No latch inferred for signal `\axil_interconnect.\s_bvalid' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:76$112'.
+No latch inferred for signal `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.\prdata' from process `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v:74$30'.
+
+24.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\risc8_soc_top.\bus_err' using process `\risc8_soc_top.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_soc_top.v:56$2'.
+  created $adff cell `$procdff$1648' with positive edge clock and positive level reset.
+Creating register for signal `\adc_to_bcd.\done' using process `\adc_to_bcd.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_to_bcd.v:23$577'.
+  created $adff cell `$procdff$1653' with positive edge clock and positive level reset.
+Creating register for signal `\adc_to_bcd.\busy' using process `\adc_to_bcd.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_to_bcd.v:23$577'.
+  created $adff cell `$procdff$1658' with positive edge clock and positive level reset.
+Creating register for signal `\adc_to_bcd.\mv' using process `\adc_to_bcd.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_to_bcd.v:23$577'.
+  created $adff cell `$procdff$1663' with positive edge clock and positive level reset.
+Creating register for signal `\adc_to_bcd.\bcd' using process `\adc_to_bcd.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_to_bcd.v:23$577'.
+  created $adff cell `$procdff$1668' with positive edge clock and positive level reset.
+Creating register for signal `\adc_to_bcd.\n' using process `\adc_to_bcd.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_to_bcd.v:23$577'.
+  created $adff cell `$procdff$1673' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.\tx' using process `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_tx.v:26$559'.
+  created $adff cell `$procdff$1678' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.\state' using process `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_tx.v:26$559'.
+  created $adff cell `$procdff$1683' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.\clk_cnt' using process `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_tx.v:26$559'.
+  created $adff cell `$procdff$1688' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.\bit_idx' using process `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_tx.v:26$559'.
+  created $adff cell `$procdff$1693' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.\shreg' using process `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_tx.v:26$559'.
+  created $adff cell `$procdff$1698' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.\data' using process `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:37$545'.
+  created $adff cell `$procdff$1703' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.\done' using process `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:37$545'.
+  created $adff cell `$procdff$1708' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.\state' using process `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:37$545'.
+  created $adff cell `$procdff$1713' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.\clk_cnt' using process `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:37$545'.
+  created $adff cell `$procdff$1718' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.\bit_idx' using process `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:37$545'.
+  created $adff cell `$procdff$1723' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.\shreg' using process `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:37$545'.
+  created $adff cell `$procdff$1728' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.\rx_meta' using process `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:27$543'.
+  created $adff cell `$procdff$1733' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.\rx_sync' using process `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:27$543'.
+  created $adff cell `$procdff$1738' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.\s_bresp' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$532'.
+  created $adff cell `$procdff$1743' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.\s_bvalid' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$532'.
+  created $adff cell `$procdff$1748' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.\s_rdata' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$532'.
+  created $adff cell `$procdff$1753' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.\s_rresp' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$532'.
+  created $adff cell `$procdff$1758' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.\s_rvalid' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$532'.
+  created $adff cell `$procdff$1763' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.\wr_q' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$532'.
+  created $adff cell `$procdff$1768' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.\wr_addr_q' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$532'.
+  created $adff cell `$procdff$1773' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.\wr_data_q' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$532'.
+  created $adff cell `$procdff$1778' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.\wcnt' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:43$512'.
+  created $adff cell `$procdff$1783' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\pwm_out' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:96$495'.
+  created $adff cell `$procdff$1788' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\top' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1793' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\cmp' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1798' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\ctrl' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1803' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\psc' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1808' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\cnt' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1813' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\cap' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1818' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\pcnt' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1823' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\wr_tmp' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1828' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\rd_tmp' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1833' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\f_ovf' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1838' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\f_cmp' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1843' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\f_cap' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1848' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\clr' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1853' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\pmax' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1858' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\tick' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+  created $adff cell `$procdff$1863' with positive edge clock and positive level reset.
+Creating register for signal `\gp_timer.\cap_sync' using process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:36$457'.
+  created $adff cell `$procdff$1868' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.\s_bresp' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$445'.
+  created $adff cell `$procdff$1873' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.\s_bvalid' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$445'.
+  created $adff cell `$procdff$1878' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.\s_rdata' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$445'.
+  created $adff cell `$procdff$1883' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.\s_rresp' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$445'.
+  created $adff cell `$procdff$1888' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.\s_rvalid' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$445'.
+  created $adff cell `$procdff$1893' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.\wr_q' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$445'.
+  created $adff cell `$procdff$1898' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.\wr_addr_q' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$445'.
+  created $adff cell `$procdff$1903' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.\wr_data_q' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$445'.
+  created $adff cell `$procdff$1908' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.\wcnt' using process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:43$425'.
+  created $adff cell `$procdff$1913' with positive edge clock and positive level reset.
+Creating register for signal `\adc_periph.\data' using process `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:36$416'.
+  created $adff cell `$procdff$1918' with positive edge clock and positive level reset.
+Creating register for signal `\adc_periph.\code_q' using process `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:36$416'.
+  created $adff cell `$procdff$1923' with positive edge clock and positive level reset.
+Creating register for signal `\adc_periph.\dig_h' using process `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:36$416'.
+  created $adff cell `$procdff$1928' with positive edge clock and positive level reset.
+Creating register for signal `\adc_periph.\dig_t' using process `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:36$416'.
+  created $adff cell `$procdff$1933' with positive edge clock and positive level reset.
+Creating register for signal `\adc_periph.\dig_o' using process `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:36$416'.
+  created $adff cell `$procdff$1938' with positive edge clock and positive level reset.
+Creating register for signal `\adc_periph.\mvh_q' using process `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:36$416'.
+  created $adff cell `$procdff$1943' with positive edge clock and positive level reset.
+Creating register for signal `\adc_periph.\mvt_q' using process `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:36$416'.
+  created $adff cell `$procdff$1948' with positive edge clock and positive level reset.
+Creating register for signal `\adc_periph.\mvo_q' using process `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:36$416'.
+  created $adff cell `$procdff$1953' with positive edge clock and positive level reset.
+Creating register for signal `\adc_periph.\new_flag' using process `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:36$416'.
+  created $adff cell `$procdff$1958' with positive edge clock and positive level reset.
+Creating register for signal `\adc_sar.\done' using process `\adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:27$398'.
+  created $adff cell `$procdff$1963' with positive edge clock and positive level reset.
+Creating register for signal `\adc_sar.\state' using process `\adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:27$398'.
+  created $adff cell `$procdff$1968' with positive edge clock and positive level reset.
+Creating register for signal `\adc_sar.\dac' using process `\adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:27$398'.
+  created $adff cell `$procdff$1973' with positive edge clock and positive level reset.
+Creating register for signal `\adc_sar.\sample' using process `\adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:27$398'.
+  created $adff cell `$procdff$1978' with positive edge clock and positive level reset.
+Creating register for signal `\adc_sar.\result' using process `\adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:27$398'.
+  created $adff cell `$procdff$1983' with positive edge clock and positive level reset.
+Creating register for signal `\adc_sar.\bit_n' using process `\adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:27$398'.
+  created $adff cell `$procdff$1988' with positive edge clock and positive level reset.
+Creating register for signal `\adc_sar.\count' using process `\adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:27$398'.
+  created $adff cell `$procdff$1993' with positive edge clock and positive level reset.
+Creating register for signal `\adc_sar.\cmp_sync' using process `\adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:20$395'.
+  created $adff cell `$procdff$1998' with positive edge clock and positive level reset.
+Creating register for signal `\regfile.\r1' using process `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:17$391'.
+  created $adff cell `$procdff$2003' with positive edge clock and positive level reset.
+Creating register for signal `\regfile.\r2' using process `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:17$391'.
+  created $adff cell `$procdff$2008' with positive edge clock and positive level reset.
+Creating register for signal `\regfile.\r3' using process `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:17$391'.
+  created $adff cell `$procdff$2013' with positive edge clock and positive level reset.
+Creating register for signal `\regfile.\r4' using process `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:17$391'.
+  created $adff cell `$procdff$2018' with positive edge clock and positive level reset.
+Creating register for signal `\regfile.\r5' using process `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:17$391'.
+  created $adff cell `$procdff$2023' with positive edge clock and positive level reset.
+Creating register for signal `\regfile.\r6' using process `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:17$391'.
+  created $adff cell `$procdff$2028' with positive edge clock and positive level reset.
+Creating register for signal `\regfile.\r7' using process `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:17$391'.
+  created $adff cell `$procdff$2033' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\pc' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2038' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\halt_seen' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2043' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\fd_instr' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2048' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\fd_valid' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2053' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\de_valid' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2058' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\de_op' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2063' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\de_rd' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2068' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\de_we' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2073' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\de_fwd_a' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2078' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\de_fwd_b' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2083' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\de_a' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2088' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\de_b' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2093' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\de_imm' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2098' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\em_valid' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2103' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\em_op' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2108' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\em_rd' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2113' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\em_we' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2118' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\em_res' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2123' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\em_addr' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2128' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\em_sdata' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2133' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\mw_valid' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2138' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\mw_rd' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2143' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\mw_we' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2148' with positive edge clock and positive level reset.
+Creating register for signal `\risc8_pipe.\mw_res' using process `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+  created $adff cell `$procdff$2153' with positive edge clock and positive level reset.
+Creating register for signal `\axil_master.\last_resp' using process `\axil_master.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261'.
+  created $adff cell `$procdff$2158' with positive edge clock and positive level reset.
+Creating register for signal `\axil_master.\m_awaddr' using process `\axil_master.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261'.
+  created $adff cell `$procdff$2163' with positive edge clock and positive level reset.
+Creating register for signal `\axil_master.\m_awvalid' using process `\axil_master.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261'.
+  created $adff cell `$procdff$2168' with positive edge clock and positive level reset.
+Creating register for signal `\axil_master.\m_wdata' using process `\axil_master.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261'.
+  created $adff cell `$procdff$2173' with positive edge clock and positive level reset.
+Creating register for signal `\axil_master.\m_wstrb' using process `\axil_master.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261'.
+  created $adff cell `$procdff$2178' with positive edge clock and positive level reset.
+Creating register for signal `\axil_master.\m_wvalid' using process `\axil_master.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261'.
+  created $adff cell `$procdff$2183' with positive edge clock and positive level reset.
+Creating register for signal `\axil_master.\m_araddr' using process `\axil_master.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261'.
+  created $adff cell `$procdff$2188' with positive edge clock and positive level reset.
+Creating register for signal `\axil_master.\m_arvalid' using process `\axil_master.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261'.
+  created $adff cell `$procdff$2193' with positive edge clock and positive level reset.
+Creating register for signal `\axil_master.\state' using process `\axil_master.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261'.
+  created $adff cell `$procdff$2198' with positive edge clock and positive level reset.
+Creating register for signal `\axil_master.\lane' using process `\axil_master.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261'.
+  created $adff cell `$procdff$2203' with positive edge clock and positive level reset.
+Creating register for signal `\axil_interconnect.\rd_busy' using process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:147$151'.
+  created $adff cell `$procdff$2208' with positive edge clock and positive level reset.
+Creating register for signal `\axil_interconnect.\rd_sel' using process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:147$151'.
+  created $adff cell `$procdff$2213' with positive edge clock and positive level reset.
+Creating register for signal `\axil_interconnect.\err_rvalid' using process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:147$151'.
+  created $adff cell `$procdff$2218' with positive edge clock and positive level reset.
+Creating register for signal `\axil_interconnect.\wr_busy' using process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:98$125'.
+  created $adff cell `$procdff$2223' with positive edge clock and positive level reset.
+Creating register for signal `\axil_interconnect.\wr_sel' using process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:98$125'.
+  created $adff cell `$procdff$2228' with positive edge clock and positive level reset.
+Creating register for signal `\axil_interconnect.\err_aw_done' using process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:98$125'.
+  created $adff cell `$procdff$2233' with positive edge clock and positive level reset.
+Creating register for signal `\axil_interconnect.\err_w_done' using process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:98$125'.
+  created $adff cell `$procdff$2238' with positive edge clock and positive level reset.
+Creating register for signal `\axil_interconnect.\err_bvalid' using process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:98$125'.
+  created $adff cell `$procdff$2243' with positive edge clock and positive level reset.
+Creating register for signal `\axil_ram.\s_rdata' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:49$102'.
+  created $adff cell `$procdff$2248' with positive edge clock and positive level reset.
+Creating register for signal `\axil_ram.\s_rvalid' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:49$102'.
+  created $adff cell `$procdff$2253' with positive edge clock and positive level reset.
+Creating register for signal `\axil_ram.\s_bvalid' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:37$98'.
+  created $adff cell `$procdff$2258' with positive edge clock and positive level reset.
+Creating register for signal `\axil_ram.\k' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+  created $dff cell `$procdff$2259' with positive edge clock.
+Creating register for signal `\axil_ram.$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$54_ADDR' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+  created $dff cell `$procdff$2260' with positive edge clock.
+Creating register for signal `\axil_ram.$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$54_DATA' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+  created $dff cell `$procdff$2261' with positive edge clock.
+Creating register for signal `\axil_ram.$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$54_EN' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+  created $dff cell `$procdff$2262' with positive edge clock.
+Creating register for signal `\axil_ram.$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$55_ADDR' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+  created $dff cell `$procdff$2263' with positive edge clock.
+Creating register for signal `\axil_ram.$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$55_DATA' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+  created $dff cell `$procdff$2264' with positive edge clock.
+Creating register for signal `\axil_ram.$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$55_EN' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+  created $dff cell `$procdff$2265' with positive edge clock.
+Creating register for signal `\axil_ram.$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$56_ADDR' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+  created $dff cell `$procdff$2266' with positive edge clock.
+Creating register for signal `\axil_ram.$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$56_DATA' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+  created $dff cell `$procdff$2267' with positive edge clock.
+Creating register for signal `\axil_ram.$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$56_EN' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+  created $dff cell `$procdff$2268' with positive edge clock.
+Creating register for signal `\axil_ram.$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$57_ADDR' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+  created $dff cell `$procdff$2269' with positive edge clock.
+Creating register for signal `\axil_ram.$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$57_DATA' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+  created $dff cell `$procdff$2270' with positive edge clock.
+Creating register for signal `\axil_ram.$memwr$\mem$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:34$57_EN' using process `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+  created $dff cell `$procdff$2271' with positive edge clock.
+Creating register for signal `\axil2apb.\paddr' using process `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+  created $adff cell `$procdff$2276' with positive edge clock and positive level reset.
+Creating register for signal `\axil2apb.\pwdata' using process `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+  created $adff cell `$procdff$2281' with positive edge clock and positive level reset.
+Creating register for signal `\axil2apb.\pstrb' using process `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+  created $adff cell `$procdff$2286' with positive edge clock and positive level reset.
+Creating register for signal `\axil2apb.\pwrite' using process `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+  created $adff cell `$procdff$2291' with positive edge clock and positive level reset.
+Creating register for signal `\axil2apb.\penable' using process `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+  created $adff cell `$procdff$2296' with positive edge clock and positive level reset.
+Creating register for signal `\axil2apb.\s_bresp' using process `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+  created $adff cell `$procdff$2301' with positive edge clock and positive level reset.
+Creating register for signal `\axil2apb.\s_bvalid' using process `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+  created $adff cell `$procdff$2306' with positive edge clock and positive level reset.
+Creating register for signal `\axil2apb.\s_rdata' using process `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+  created $adff cell `$procdff$2311' with positive edge clock and positive level reset.
+Creating register for signal `\axil2apb.\s_rresp' using process `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+  created $adff cell `$procdff$2316' with positive edge clock and positive level reset.
+Creating register for signal `\axil2apb.\s_rvalid' using process `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+  created $adff cell `$procdff$2321' with positive edge clock and positive level reset.
+Creating register for signal `\axil2apb.\psel' using process `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+  created $adff cell `$procdff$2326' with positive edge clock and positive level reset.
+Creating register for signal `\axil2apb.\state' using process `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+  created $adff cell `$procdff$2331' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.\rx_buf' using process `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v:62$24'.
+  created $adff cell `$procdff$2336' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.\rx_valid' using process `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v:62$24'.
+  created $adff cell `$procdff$2341' with positive edge clock and positive level reset.
+Creating register for signal `\apb_gpio.\gpio_out' using process `\apb_gpio.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_gpio.v:18$12'.
+  created $adff cell `$procdff$2346' with positive edge clock and positive level reset.
+
+24.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+24.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\risc8_soc_top.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_soc_top.v:56$2'.
+Removing empty process `risc8_soc_top.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_soc_top.v:56$2'.
+Found and cleaned up 3 empty switches in `\adc_to_bcd.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_to_bcd.v:23$577'.
+Removing empty process `adc_to_bcd.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_to_bcd.v:23$577'.
+Found and cleaned up 6 empty switches in `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_tx.v:26$559'.
+Removing empty process `$paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_tx.v:26$559'.
+Found and cleaned up 8 empty switches in `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:37$545'.
+Removing empty process `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:37$545'.
+Removing empty process `$paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/uart_rx.v:27$543'.
+Found and cleaned up 4 empty switches in `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$532'.
+Removing empty process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$532'.
+Found and cleaned up 1 empty switch in `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:43$512'.
+Removing empty process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:43$512'.
+Found and cleaned up 1 empty switch in `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:103$505'.
+Removing empty process `gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:103$505'.
+Removing empty process `gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:96$495'.
+Found and cleaned up 14 empty switches in `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+Removing empty process `gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:47$467'.
+Removing empty process `gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:36$457'.
+Found and cleaned up 4 empty switches in `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$445'.
+Removing empty process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:73$445'.
+Found and cleaned up 1 empty switch in `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:43$425'.
+Removing empty process `$paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2reg8.v:43$425'.
+Found and cleaned up 1 empty switch in `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:59$418'.
+Removing empty process `adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:59$418'.
+Found and cleaned up 5 empty switches in `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:36$416'.
+Removing empty process `adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:36$416'.
+Found and cleaned up 4 empty switches in `\adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:27$398'.
+Removing empty process `adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:27$398'.
+Removing empty process `adc_sar.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_sar.v:20$395'.
+Found and cleaned up 1 empty switch in `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:53$394'.
+Removing empty process `regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:53$394'.
+Found and cleaned up 1 empty switch in `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:40$393'.
+Removing empty process `regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:40$393'.
+Found and cleaned up 2 empty switches in `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:17$391'.
+Removing empty process `regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:17$391'.
+Found and cleaned up 1 empty switch in `\alu.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/alu.v:10$384'.
+Removing empty process `alu.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/alu.v:10$384'.
+Found and cleaned up 7 empty switches in `\risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+Removing empty process `risc8_pipe.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/risc8_pipe.v:126$370'.
+Found and cleaned up 1 empty switch in `\prog_rom.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/prog_rom.v:6$265'.
+Removing empty process `prog_rom.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/prog_rom.v:6$265'.
+Found and cleaned up 9 empty switches in `\axil_master.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261'.
+Removing empty process `axil_master.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_master.v:52$261'.
+Found and cleaned up 4 empty switches in `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$206'.
+Removing empty process `axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$206'.
+Found and cleaned up 4 empty switches in `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$156'.
+Removing empty process `axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$156'.
+Found and cleaned up 3 empty switches in `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:147$151'.
+Removing empty process `axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:147$151'.
+Found and cleaned up 3 empty switches in `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:128$139'.
+Removing empty process `axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:128$139'.
+Found and cleaned up 6 empty switches in `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:98$125'.
+Removing empty process `axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:98$125'.
+Found and cleaned up 4 empty switches in `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:76$112'.
+Removing empty process `axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:76$112'.
+Found and cleaned up 2 empty switches in `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:49$102'.
+Removing empty process `axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:49$102'.
+Found and cleaned up 2 empty switches in `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:37$98'.
+Removing empty process `axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:37$98'.
+Found and cleaned up 5 empty switches in `\axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+Removing empty process `axil_ram.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_ram.v:31$61'.
+Found and cleaned up 7 empty switches in `\axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+Removing empty process `axil2apb.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil2apb.v:56$48'.
+Found and cleaned up 1 empty switch in `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v:74$30'.
+Removing empty process `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v:74$30'.
+Found and cleaned up 2 empty switches in `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v:62$24'.
+Removing empty process `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v:62$24'.
+Found and cleaned up 1 empty switch in `\apb_gpio.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_gpio.v:18$12'.
+Removing empty process `apb_gpio.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_gpio.v:18$12'.
+Cleaned up 119 empty switches.
+
+24.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module risc8_soc_top.
+<suppressed ~4 debug messages>
+Optimizing module adc_to_bcd.
+<suppressed ~11 debug messages>
+Optimizing module $paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.
+<suppressed ~15 debug messages>
+Optimizing module $paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.
+<suppressed ~25 debug messages>
+Optimizing module $paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.
+<suppressed ~19 debug messages>
+Optimizing module gp_timer.
+<suppressed ~37 debug messages>
+Optimizing module $paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.
+<suppressed ~19 debug messages>
+Optimizing module adc_periph.
+<suppressed ~20 debug messages>
+Optimizing module adc_sar.
+<suppressed ~24 debug messages>
+Optimizing module regfile.
+<suppressed ~14 debug messages>
+Optimizing module alu.
+Optimizing module risc8_pipe.
+<suppressed ~77 debug messages>
+Optimizing module prog_rom.
+<suppressed ~2 debug messages>
+Optimizing module axil_master.
+<suppressed ~29 debug messages>
+Optimizing module axil_interconnect.
+<suppressed ~25 debug messages>
+Optimizing module axil_ram.
+<suppressed ~6 debug messages>
+Optimizing module axil_adc.
+Optimizing module axil_timer.
+Optimizing module axil2apb.
+<suppressed ~32 debug messages>
+Optimizing module $paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.
+<suppressed ~6 debug messages>
+Optimizing module apb_gpio.
+<suppressed ~3 debug messages>
+
+25. Executing FLATTEN pass (flatten design).
+Deleting now unused module adc_to_bcd.
+Deleting now unused module $paramod\uart_tx\CLKS_PER_BIT=s32'00000000000000000000001101100100.
+Deleting now unused module $paramod\uart_rx\CLKS_PER_BIT=s32'00000000000000000000001101100100.
+Deleting now unused module $paramod\axil2reg8\NREGS=s32'00000000000000000000000000001011.
+Deleting now unused module gp_timer.
+Deleting now unused module $paramod\axil2reg8\NREGS=s32'00000000000000000000000000000100.
+Deleting now unused module adc_periph.
+Deleting now unused module adc_sar.
+Deleting now unused module regfile.
+Deleting now unused module alu.
+Deleting now unused module risc8_pipe.
+Deleting now unused module prog_rom.
+Deleting now unused module axil_master.
+Deleting now unused module axil_interconnect.
+Deleting now unused module axil_ram.
+Deleting now unused module axil_adc.
+Deleting now unused module axil_timer.
+Deleting now unused module axil2apb.
+Deleting now unused module $paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.
+Deleting now unused module apb_gpio.
+<suppressed ~20 debug messages>
+
+26. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \risc8_soc_top..
+Removed 213 unused cells and 1297 unused wires.
+<suppressed ~541 debug messages>

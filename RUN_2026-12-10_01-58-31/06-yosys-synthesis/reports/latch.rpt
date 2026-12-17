@@ -1,0 +1,23 @@
+
+34. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\gp_timer.\rdata' from process `\gp_timer.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/gp_timer.v:103$505'.
+No latch inferred for signal `\adc_periph.\rdata' from process `\adc_periph.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/adc_periph.v:59$418'.
+No latch inferred for signal `\regfile.\rdata_b' from process `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:53$394'.
+No latch inferred for signal `\regfile.\rdata_a' from process `\regfile.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/regfile.v:40$393'.
+No latch inferred for signal `\alu.\y' from process `\alu.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/alu.v:10$384'.
+No latch inferred for signal `\prog_rom.\data' from process `\prog_rom.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/prog_rom.v:6$265'.
+No latch inferred for signal `\axil_interconnect.\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$108.$result' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$206'.
+No latch inferred for signal `\axil_interconnect.\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$110.$result' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$206'.
+No latch inferred for signal `\axil_interconnect.\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$110.a' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:120$206'.
+No latch inferred for signal `\axil_interconnect.\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$107.$result' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$156'.
+No latch inferred for signal `\axil_interconnect.\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$109.$result' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$156'.
+No latch inferred for signal `\axil_interconnect.\decode$func$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$109.a' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:65$156'.
+No latch inferred for signal `\axil_interconnect.\s_arready' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:128$139'.
+No latch inferred for signal `\axil_interconnect.\s_rdata' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:128$139'.
+No latch inferred for signal `\axil_interconnect.\s_rresp' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:128$139'.
+No latch inferred for signal `\axil_interconnect.\s_rvalid' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:128$139'.
+No latch inferred for signal `\axil_interconnect.\s_awready' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:76$112'.
+No latch inferred for signal `\axil_interconnect.\s_wready' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:76$112'.
+No latch inferred for signal `\axil_interconnect.\s_bresp' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:76$112'.
+No latch inferred for signal `\axil_interconnect.\s_bvalid' from process `\axil_interconnect.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/axil_interconnect.v:76$112'.
+No latch inferred for signal `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.\prdata' from process `$paramod\apb_uart\CLKS_PER_BIT=s32'00000000000000000000001101100100.$proc$/home/longhnse204586/p5-risc8-axi-soc/src/apb_uart.v:74$30'.

@@ -1,0 +1,81 @@
+[dumpfile] "sim/tb_soc.vcd"
+[savefile] "sim/p5_waves.gtkw"
+[timestart] 0
+[size] 1440 850
+[pos] -1 -1
+*-15.000000 5520000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_soc.
+[treeopen] tb_soc.dut.
+@200
+-=== 1. SYSTEM & CPU PIPELINE ===
+@28
+tb_soc.clk
+tb_soc.rst_n
+@22
+tb_soc.dut.u_cpu.pc[7:0]
+tb_soc.dut.u_cpu.fd_instr[15:0]
+@28
+tb_soc.dut.u_cpu.stall_id
+tb_soc.dut.u_cpu.ex_take
+tb_soc.dut.u_cpu.freeze
+tb_soc.dut.u_cpu.retire
+tb_soc.dut.u_cpu.de_fwd_a[1:0]
+tb_soc.dut.u_cpu.de_fwd_b[1:0]
+@200
+-=== 2. AMBA AXI4-LITE BUS ===
+@22
+tb_soc.dut.awaddr[31:0]
+@28
+tb_soc.dut.awvalid
+tb_soc.dut.awready
+@22
+tb_soc.dut.wdata[31:0]
+@28
+tb_soc.dut.wstrb[3:0]
+tb_soc.dut.wvalid
+tb_soc.dut.wready
+tb_soc.dut.bresp[1:0]
+tb_soc.dut.bvalid
+tb_soc.dut.bready
+@22
+tb_soc.dut.araddr[31:0]
+@28
+tb_soc.dut.arvalid
+tb_soc.dut.arready
+@22
+tb_soc.dut.rdata[31:0]
+@28
+tb_soc.dut.rresp[1:0]
+tb_soc.dut.rvalid
+tb_soc.dut.rready
+@200
+-=== 3. APB BRIDGE ===
+@22
+tb_soc.dut.paddr[31:0]
+@28
+tb_soc.dut.pwrite
+tb_soc.dut.psel_uart
+tb_soc.dut.psel_gpio
+tb_soc.dut.penable
+tb_soc.dut.pready_uart
+@22
+tb_soc.dut.pwdata[31:0]
+tb_soc.dut.prdata_uart[31:0]
+@200
+-=== 4. PERIPHERALS (GPIO, TIMER, ADC, UART) ===
+@22
+tb_soc.dut.gpio_out[7:0]
+@28
+tb_soc.dut.pwm_out
+tb_soc.cap_in
+tb_soc.dut.timer_irq
+tb_soc.dut.adc_sample
+@24
+tb_soc.dut.adc_dac[7:0]
+@28
+tb_soc.dut.adc_cmp
+tb_soc.dut.uart_tx
+tb_soc.dut.uart_rx
+tb_soc.dut.bus_err
+[pattern_trace] 1
+[pattern_trace] 0
